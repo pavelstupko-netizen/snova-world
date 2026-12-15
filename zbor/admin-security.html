@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Защита — кабинет команды</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/zbor.css">
+</head>
+<body>
+<div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html" aria-label="Збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>збор</b><i>цифровой збор</i></span></a>
+  <nav class="nav" aria-label="Главное меню">
+    <span class="pill dawn">Владелец</span>
+<form method="get" action="index.html"><button class="btn small ghost">Выйти</button></form>
+  </nav>
+</div></header>
+<main>
+<div class="wrap adm">
+  <nav class="side" aria-label="Разделы кабинета">
+    
+    <a href="admin.html" class="">Сводка</a>
+    
+    <a href="admin-people.html" class="">Участники</a>
+    <a href="admin-topics.html" class="">Темы</a>
+    <a href="admin-journal.html" class="">Журнал</a>
+    <a href="admin-security.html" class="on">Защита</a>
+    
+    <a href="admin-team.html" class="">Команда</a>
+    <p class="who">Вы вошли как Демо-владелец. Сессия закроется через 20 минут без действий.</p>
+  </nav>
+  <div>
+<h1>Защита</h1>
+<p class="sub">Проверка при каждом открытии страницы. Красный пункт — повод остановиться и разобраться.</p>
+<ul class="chk">
+  
+  <li><span class="pill warn">нет</span><b>Демо-режим выключен</b><span>Вход без Telegram закрыт. В демо открыт — только для показа.</span></li>
+  
+  <li><span class="pill warn">нет</span><b>Соединение по HTTPS</b><span>Без HTTPS пароль и cookie можно перехватить в кафе по Wi-Fi.</span></li>
+  
+  <li><span class="pill ok">да</span><b>Ключи доступны только владельцу процесса</b><span>Права 600 на файл ключей.</span></li>
+  
+  <li><span class="pill ok">да</span><b>Базы доступны только владельцу процесса</b><span>Права 600 на файлы баз.</span></li>
+  
+  <li><span class="pill ok">да</span><b>Журнал не правили задним числом</b><span>Цепочка подписей сходится.</span></li>
+  
+  <li><span class="pill ok">да</span><b>У всех админов настроен второй шаг</b><span>Вход — Telegram и код из приложения.</span></li>
+  
+  <li><span class="pill ok">да</span><b>Сторонних скриптов и счётчиков нет</b><span>Шрифты лежат у нас. Скрипт Telegram — только на странице входа.</span></li>
+  
+  <li><span class="pill ok">да</span><b>Подписка выключена</b><span>Подписка заложена в базе, но не работает. Включается флагом ZBOR_SUBSCRIPTION=1.</span></li>
+  
+  <li><span class="pill warn">нет</span><b>Номера подтверждаются</b><span>Пока нет: способ проверки +381 ещё выбираем. Гипотеза — человек сам шлёт SMS с кодом.</span></li>
+  
+</ul>
+<section class="card mt">
+  <h3>Открытые сессии</h3>
+  <p>админов: <b class="tnum">4</b> · ждут второго шага: <b class="tnum">5</b> · участников: <b class="tnum">10</b></p>
+</section>
+</div>
+</div>
+</main>
+
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();location.href=e.target.getAttribute("action")})</script></body></html>

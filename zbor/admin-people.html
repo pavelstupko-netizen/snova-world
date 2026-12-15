@@ -1,0 +1,1423 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Участники — кабинет команды</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/zbor.css">
+</head>
+<body>
+<div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html" aria-label="Збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>збор</b><i>цифровой збор</i></span></a>
+  <nav class="nav" aria-label="Главное меню">
+    <span class="pill dawn">Владелец</span>
+<form method="get" action="index.html"><button class="btn small ghost">Выйти</button></form>
+  </nav>
+</div></header>
+<main>
+<div class="wrap adm">
+  <nav class="side" aria-label="Разделы кабинета">
+    
+    <a href="admin.html" class="">Сводка</a>
+    
+    <a href="admin-people.html" class="on">Участники</a>
+    <a href="admin-topics.html" class="">Темы</a>
+    <a href="admin-journal.html" class="">Журнал</a>
+    <a href="admin-security.html" class="">Защита</a>
+    
+    <a href="admin-team.html" class="">Команда</a>
+    <p class="who">Вы вошли как Демо-владелец. Сессия закроется через 20 минут без действий.</p>
+  </nav>
+  <div>
+<h1>Участники</h1>
+<p class="sub">Имена и номера скрыты. Открыть карточку можно только с причиной — она попадёт в журнал.</p>
+<form method="get" class="inline" action="admin-people.html">
+  <div class="field"><label for="tg">Найти по номеру +381 или Telegram id</label><input class="in" id="tg" name="tg" value="" placeholder="+381 6… или 123456789"></div>
+  <button class="btn">Найти</button>
+</form>
+<p class="hint">По имени искать нельзя: имена зашифрованы. Это нарочно. Поиск по номеру записывается в журнал.</p>
+
+<details class="more mt"><summary>Открыть весь список с именами</summary><div>
+  <form method="get" action="admin-people.html" class="inline">
+    
+    <div class="field"><label for="ra">Зачем открываете?</label><input class="in" id="ra" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: сверка перед встречей"></div>
+    <button class="btn">Открыть список</button>
+  </form>
+  <p class="hint">Только для владельца. Причину и число открытых имён увидят все админы в журнале.</p>
+</div></details>
+
+<div class="card mt">
+
+<table class="tbl">
+  <thead><tr><th>Имя</th><th class="hide-s">Телефон</th><th class="hide-s">С нами с</th><th class="hide-s">О себе</th><th></th></tr></thead>
+  <tbody>
+  
+  <tr>
+    <td>П••••а</td>
+    <td class="hide-s tnum">+3816••••••16</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r1"><b>Зачем открываете?</b></label>
+          <input class="in" id="r1" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d1"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d1" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М••а</td>
+    <td class="hide-s tnum">+3816••••••47</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r2"><b>Зачем открываете?</b></label>
+          <input class="in" id="r2" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d2"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d2" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••06</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r3"><b>Зачем открываете?</b></label>
+          <input class="in" id="r3" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d3"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d3" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••94</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r4"><b>Зачем открываете?</b></label>
+          <input class="in" id="r4" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d4"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d4" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Т••••к</td>
+    <td class="hide-s tnum">+3816••••••58</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r5"><b>Зачем открываете?</b></label>
+          <input class="in" id="r5" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d5"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d5" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••05</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r6"><b>Зачем открываете?</b></label>
+          <input class="in" id="r6" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d6"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d6" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••88</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r7"><b>Зачем открываете?</b></label>
+          <input class="in" id="r7" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d7"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d7" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••53</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r8"><b>Зачем открываете?</b></label>
+          <input class="in" id="r8" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d8"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d8" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••29</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r9"><b>Зачем открываете?</b></label>
+          <input class="in" id="r9" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d9"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d9" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••59</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r10"><b>Зачем открываете?</b></label>
+          <input class="in" id="r10" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d10"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d10" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Т•••р</td>
+    <td class="hide-s tnum">+3816••••••46</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r11"><b>Зачем открываете?</b></label>
+          <input class="in" id="r11" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d11"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d11" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••19</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r12"><b>Зачем открываете?</b></label>
+          <input class="in" id="r12" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d12"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d12" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>К••я</td>
+    <td class="hide-s tnum">+3816••••••71</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r13"><b>Зачем открываете?</b></label>
+          <input class="in" id="r13" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d13"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d13" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••59</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r14"><b>Зачем открываете?</b></label>
+          <input class="in" id="r14" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d14"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d14" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>П••а</td>
+    <td class="hide-s tnum">+3816••••••86</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r15"><b>Зачем открываете?</b></label>
+          <input class="in" id="r15" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d15"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d15" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••48</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r16"><b>Зачем открываете?</b></label>
+          <input class="in" id="r16" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d16"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d16" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••62</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r17"><b>Зачем открываете?</b></label>
+          <input class="in" id="r17" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d17"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d17" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>А••а</td>
+    <td class="hide-s tnum">+3816••••••33</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r18"><b>Зачем открываете?</b></label>
+          <input class="in" id="r18" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d18"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d18" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Т•••р</td>
+    <td class="hide-s tnum">+3816••••••14</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r19"><b>Зачем открываете?</b></label>
+          <input class="in" id="r19" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d19"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d19" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Н••••а</td>
+    <td class="hide-s tnum">+3816••••••90</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r20"><b>Зачем открываете?</b></label>
+          <input class="in" id="r20" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d20"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d20" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••95</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r21"><b>Зачем открываете?</b></label>
+          <input class="in" id="r21" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d21"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d21" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>С••ж</td>
+    <td class="hide-s tnum">+3816••••••29</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r22"><b>Зачем открываете?</b></label>
+          <input class="in" id="r22" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d22"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d22" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••93</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r23"><b>Зачем открываете?</b></label>
+          <input class="in" id="r23" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d23"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d23" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Н••••а</td>
+    <td class="hide-s tnum">+3816••••••89</td>
+    <td class="hide-s tnum">2026-12-15</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r24"><b>Зачем открываете?</b></label>
+          <input class="in" id="r24" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d24"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d24" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Д••а</td>
+    <td class="hide-s tnum">+3816••••••26</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r25"><b>Зачем открываете?</b></label>
+          <input class="in" id="r25" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d25"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d25" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••30</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r26"><b>Зачем открываете?</b></label>
+          <input class="in" id="r26" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d26"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d26" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••85</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r27"><b>Зачем открываете?</b></label>
+          <input class="in" id="r27" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d27"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d27" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••76</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r28"><b>Зачем открываете?</b></label>
+          <input class="in" id="r28" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d28"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d28" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>К••••л</td>
+    <td class="hide-s tnum">+3816••••••28</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r29"><b>Зачем открываете?</b></label>
+          <input class="in" id="r29" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d29"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d29" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••37</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r30"><b>Зачем открываете?</b></label>
+          <input class="in" id="r30" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d30"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d30" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••41</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r31"><b>Зачем открываете?</b></label>
+          <input class="in" id="r31" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d31"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d31" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Д••а</td>
+    <td class="hide-s tnum">+3816••••••52</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r32"><b>Зачем открываете?</b></label>
+          <input class="in" id="r32" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d32"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d32" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••23</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r33"><b>Зачем открываете?</b></label>
+          <input class="in" id="r33" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d33"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d33" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>А••а</td>
+    <td class="hide-s tnum">+3816••••••26</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r34"><b>Зачем открываете?</b></label>
+          <input class="in" id="r34" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d34"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d34" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Ю•я</td>
+    <td class="hide-s tnum">+3816••••••91</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r35"><b>Зачем открываете?</b></label>
+          <input class="in" id="r35" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d35"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d35" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>К•••а</td>
+    <td class="hide-s tnum">+3816••••••16</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r36"><b>Зачем открываете?</b></label>
+          <input class="in" id="r36" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d36"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d36" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>И•а</td>
+    <td class="hide-s tnum">+3816••••••00</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r37"><b>Зачем открываете?</b></label>
+          <input class="in" id="r37" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d37"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d37" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>К•••а</td>
+    <td class="hide-s tnum">+3816••••••58</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r38"><b>Зачем открываете?</b></label>
+          <input class="in" id="r38" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d38"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d38" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Т•••р</td>
+    <td class="hide-s tnum">+3816••••••67</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r39"><b>Зачем открываете?</b></label>
+          <input class="in" id="r39" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d39"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d39" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••42</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r40"><b>Зачем открываете?</b></label>
+          <input class="in" id="r40" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d40"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d40" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••36</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r41"><b>Зачем открываете?</b></label>
+          <input class="in" id="r41" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d41"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d41" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••57</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r42"><b>Зачем открываете?</b></label>
+          <input class="in" id="r42" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d42"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d42" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Е••р</td>
+    <td class="hide-s tnum">+3816••••••15</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r43"><b>Зачем открываете?</b></label>
+          <input class="in" id="r43" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d43"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d43" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>К••я</td>
+    <td class="hide-s tnum">+3816••••••63</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r44"><b>Зачем открываете?</b></label>
+          <input class="in" id="r44" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d44"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d44" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••12</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r45"><b>Зачем открываете?</b></label>
+          <input class="in" id="r45" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d45"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d45" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>М••а</td>
+    <td class="hide-s tnum">+3816••••••65</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r46"><b>Зачем открываете?</b></label>
+          <input class="in" id="r46" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d46"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d46" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Ю•я</td>
+    <td class="hide-s tnum">+3816••••••01</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r47"><b>Зачем открываете?</b></label>
+          <input class="in" id="r47" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d47"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d47" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••40</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r48"><b>Зачем открываете?</b></label>
+          <input class="in" id="r48" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d48"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d48" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••74</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r49"><b>Зачем открываете?</b></label>
+          <input class="in" id="r49" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d49"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d49" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Н••••а</td>
+    <td class="hide-s tnum">+3816••••••27</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
+    <td><div class="row-actions">
+      <details><summary class="btn small ghost">Открыть</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="r50"><b>Зачем открываете?</b></label>
+          <input class="in" id="r50" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: просьба исправить имя">
+          <p>Причину увидят все админы в журнале.</p>
+          <button class="btn small">Открыть карточку</button>
+        </form>
+      </details>
+      <details><summary class="btn small danger">Удалить</summary>
+        <form class="pop" method="get" action="admin-people.html">
+          
+          <label for="d50"><b>Удалить участника навсегда?</b></label>
+          <input class="in" id="d50" name="reason" minlength="5" maxlength="200" required="" placeholder="Причина: например, просьба участника">
+          <p>Восстановить нельзя. Удалятся номер, профиль и темы.</p>
+          <button class="btn small danger">Удалить</button>
+        </form>
+      </details>
+    </div></td>
+  </tr>
+  
+  </tbody>
+</table>
+
+</div>
+
+<div class="pager">
+  
+  <span class="tnum">Страница 1 из 4 · всего 170</span>
+  <a class="btn small ghost" href="index.html">Дальше</a>
+</div>
+
+</div>
+</div>
+</main>
+
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();location.href=e.target.getAttribute("action")})</script></body></html>

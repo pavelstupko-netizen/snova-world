@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Збор — цифровой збор русскоговорящих в Сербии</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/zbor.css">
+</head>
+<body>
+<div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html" aria-label="Збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>збор</b><i>цифровой збор</i></span></a>
+  <nav class="nav" aria-label="Главное меню">
+    
+  </nav>
+</div></header>
+<main>
+<section class="wrap narrow sec">
+  <p class="qcount">Вход в кабинет команды · шаг 2 из 2</p>
+  
+  <h2>Код из приложения</h2>
+  <p class="sub">Откройте приложение для кодов и введите шесть цифр для «Zbor».</p>
+  
+  <form method="get" class="form mt" action="admin.html">
+    
+    <div class="field">
+      <label for="code">Шесть цифр</label>
+      <input class="in code6" id="code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,7}" maxlength="7" required="" autofocus="">
+      
+      <p class="hint">Демо: сейчас код — <b class="tnum">101656</b>. На сервере подсказки нет.</p>
+    </div>
+    <div><button class="btn">Войти</button></div>
+  </form>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <span>Збор — инициатива «9 декабря». Некоммерческий проект.</span>
+  <a href="privacy.html">Как мы обращаемся с данными</a>
+  <a class="r" href="admin-login.html">Для команды</a>
+</div></footer>
+
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();location.href=e.target.getAttribute("action")})</script></body></html>

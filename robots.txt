@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /zbor/
 Sitemap: https://snova.world/sitemap.xml

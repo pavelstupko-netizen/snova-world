@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Вход — Збор</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/zbor.css">
+</head>
+<body>
+<div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html" aria-label="Збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>збор</b><i>цифровой збор</i></span></a>
+  <nav class="nav" aria-label="Главное меню">
+    
+    <a class="hide-s" href="portrait.html">Портрет диаспоры</a>
+    <a class="hide-s" href="index.html#data">Что собираем</a>
+    <a class="hide-s" href="index.html#safe">Как защищаем</a>
+    <a class="btn small" href="login.html">Войти</a>
+    
+  </nav>
+</div></header>
+<main>
+<section class="wrap narrow msg">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg>
+  
+  <h1>Вход через Telegram</h1>
+  <p>Пароль не нужен. Telegram подтвердит, что это вы. Сербский номер вы укажете на следующем шаге.</p>
+  
+  <div class="cta">
+    
+  </div>
+  
+  <div class="card mt tl">
+    <h3>Демо: вход без Telegram</h3>
+    
+    <p>Telegram подставит эти поля сам. Здесь их можно ввести вручную.</p>
+    <form method="get" action="join.html" class="form mt">
+      
+      <div class="field"><label for="f">Имя в Telegram</label><input class="in" id="f" name="first" required="" maxlength="60" autocomplete="given-name"></div>
+      <div class="field"><label for="l">Фамилия в Telegram <em>— если есть</em></label><input class="in" id="l" name="last" maxlength="60" autocomplete="family-name"></div>
+      <div class="field"><label for="u">Ник <em>— если есть</em></label><input class="in" id="u" name="username" maxlength="40" autocomplete="off" placeholder="@nick"></div>
+      <button class="btn">Войти</button>
+    </form>
+    
+  </div>
+  
+</section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <span>Збор — инициатива «9 декабря». Некоммерческий проект.</span>
+  <a href="privacy.html">Как мы обращаемся с данными</a>
+  <a class="r" href="admin-login.html">Для команды</a>
+</div></footer>
+
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();location.href=e.target.getAttribute("action")})</script></body></html>

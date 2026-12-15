@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Что для вас важно — Збор</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/zbor.css">
+</head>
+<body>
+<div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html" aria-label="Збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>збор</b><i>цифровой збор</i></span></a>
+  <nav class="nav" aria-label="Главное меню">
+    
+    <a class="hide-s" href="portrait.html">Портрет диаспоры</a>
+    <a class="hide-s" href="index.html#data">Что собираем</a>
+    <a class="hide-s" href="index.html#safe">Как защищаем</a>
+    <a class="btn small" href="me.html">Мой кабинет</a>
+    
+    
+  </nav>
+</div></header>
+<main>
+<section class="wrap narrow sec">
+  <p class="qcount">Шаг 3 из 3</p>
+  <h2>Что для вас сейчас важнее всего?</h2>
+  <p class="sub">Нам правда интересно, что волнует людей. Выберите до 3 тем.</p>
+  <form method="get" class="form mt" action="me.html">
+    
+    <fieldset class="q"><legend>Самые важные темы</legend>
+      <div class="opts"><label class="opt"><input type="checkbox" name="topics" value="Документы, ВНЖ и визараны"><span>Документы, ВНЖ и визараны</span></label><label class="opt"><input type="checkbox" name="topics" value="Паспорт и гражданство"><span>Паспорт и гражданство</span></label><label class="opt"><input type="checkbox" name="topics" value="Работа и бизнес"><span>Работа и бизнес</span></label><label class="opt"><input type="checkbox" name="topics" value="Жильё"><span>Жильё</span></label><label class="opt"><input type="checkbox" name="topics" value="Дети и школа"><span>Дети и школа</span></label><label class="opt"><input type="checkbox" name="topics" value="Здоровье"><span>Здоровье</span></label><label class="opt"><input type="checkbox" name="topics" value="Сербский язык"><span>Сербский язык</span></label><label class="opt"><input type="checkbox" name="topics" value="Деньги и банки"><span>Деньги и банки</span></label><label class="opt"><input type="checkbox" name="topics" value="Другое"><span>Другое</span></label></div>
+      </fieldset>
+    <div class="field"><label for="tn">Своими словами <em>— если хотите</em></label>
+      <textarea class="in" id="tn" name="topic_note" maxlength="300" rows="4" placeholder="Что именно волнует. Не пишите имена, телефоны и адреса."></textarea>
+      <p class="hint">Команда читает эти записки без имени и номера.</p></div>
+    <div class="lock"><span><b>Что будет дальше.</b> Раз в месяц мы публикуем, какие темы волнуют больше всего. Личный ответ каждому пока не обещаем: сначала соберём, кто за какую тему отвечает.</span></div>
+    <div class="stickybar">
+      <button class="btn">Готово</button>
+      <button class="btn ghost" name="skip" value="1" formnovalidate="">Пропустить</button>
+    </div>
+  </form>
+</section>
+</main>
+
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();location.href=e.target.getAttribute("action")})</script></body></html>
