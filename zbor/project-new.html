@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Предложить проект — Збор</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/zbor.css">
+</head>
+<body>
+<div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html" aria-label="Цифровой збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>цифровой збор</b></span></a>
+  <nav class="nav" aria-label="Главное меню">
+    
+    <a class="hide-s" href="portrait.html">Портрет диаспоры</a>
+    <a class="hide-s" href="projects.html">Проекты</a>
+    <a class="hide-s" href="index.html#data">Что собираем</a>
+    <a class="hide-s" href="index.html#safe">Как защищаем</a>
+    <a class="btn small" href="me.html">Мой кабинет</a>
+    
+    
+  </nav>
+</div></header>
+<main>
+<section class="wrap narrow sec">
+  <h2>Предложить проект</h2>
+  <p class="sub">Сообщество, кафе, бизнес или благотворительный проект русскоговорящих в Сербии. Команда проверит и добавит в библиотеку.</p>
+  <div class="lock"><span><b>Только публичное.</b> Пишите то, что проект сам рассказывает о себе. Не указывайте личные телефоны, адреса и имена людей. Кто предложил проект, мы не сохраняем.</span></div>
+  <form method="get" class="form mt" action="project-new.html">
+    
+    <fieldset class="q"><legend>Что это</legend><div class="opts"><label class="opt"><input type="radio" name="kind" value="Сообщество" required=""><span>Сообщество</span></label><label class="opt"><input type="radio" name="kind" value="Кафе и бизнес" required=""><span>Кафе и бизнес</span></label><label class="opt"><input type="radio" name="kind" value="Благотворительность" required=""><span>Благотворительность</span></label><label class="opt"><input type="radio" name="kind" value="Другой проект" required=""><span>Другой проект</span></label></div>
+      </fieldset>
+    <div class="field"><label for="n">Название</label><input class="in" id="n" name="name" value="" maxlength="80" required="">
+      </div>
+    <div class="field"><label for="c">Город</label><select class="in" id="c" name="city" required=""><option value="">Выберите город</option><option>Белград</option><option>Нови-Сад</option><option>Ниш</option><option>Суботица</option><option>Крагуевац</option><option>Панчево</option><option>Нови-Пазар</option><option>Чачак</option><option>Кралево</option><option>Зренянин</option><option>Сомбор</option><option>Вршац</option><option>Шабац</option><option>Смедерево</option><option>Онлайн или по всей Сербии</option><option>Другой населённый пункт Сербии</option></select>
+      </div>
+    <div class="field"><label for="a">Адрес <em>— для кафе и бизнеса, если есть</em></label><input class="in" id="a" name="address" value="" maxlength="120" placeholder="Улица и дом"></div>
+    <div class="field"><label for="ab">О проекте</label><textarea class="in" id="ab" name="about" maxlength="300" rows="3" required="" placeholder="Чем занимается, для кого"></textarea>
+      </div>
+    <div class="field"><label for="j">Как присоединиться <em>— если хотите</em></label><textarea class="in" id="j" name="join_how" maxlength="200" rows="2" placeholder="Например: встречи по субботам, пишите в чат"></textarea></div>
+    <div class="field"><label for="l">Ссылка</label><input class="in" id="l" name="link" value="" maxlength="200" required="" placeholder="https://… или @канал">
+      <p class="hint">Сайт, канал или чат проекта в Telegram.</p></div>
+    <div class="stickybar"><button class="btn">Отправить на проверку</button><a class="btn ghost" href="projects.html">Отмена</a></div>
+  </form>
+</section>
+</main>
+
+
+<script>document.addEventListener("submit",function(e){e.preventDefault();location.href=e.target.getAttribute("action")})</script></body></html>

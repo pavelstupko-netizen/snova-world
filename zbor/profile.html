@@ -10,10 +10,11 @@
 <body>
 <div class="demo">Демо-версия MVP. Все имена и цифры ненастоящие. Это статичная копия: можно пройти все экраны, но введённое никуда не сохраняется.</div>
 <header class="top"><div class="wrap top-in">
-  <a class="logo" href="index.html" aria-label="Збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>збор</b><i>цифровой збор</i></span></a>
+  <a class="logo" href="index.html" aria-label="Цифровой збор — на главную"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="17" fill="#E9A23B"></circle><rect x="42.40" y="8.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(0 50.00 16.00)"></rect><rect x="66.44" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(45 74.04 25.96)"></rect><rect x="76.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(90 84.00 50.00)"></rect><rect x="66.44" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(135 74.04 74.04)"></rect><rect x="42.40" y="76.40" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(180 50.00 84.00)"></rect><rect x="18.36" y="66.44" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(225 25.96 74.04)"></rect><rect x="8.40" y="42.40" width="15.2" height="15.2" rx="4.6" fill="#3F7D58" transform="rotate(270 16.00 50.00)"></rect><rect x="18.36" y="18.36" width="15.2" height="15.2" rx="4.6" fill="#0F6E6E" transform="rotate(315 25.96 25.96)"></rect></svg><span><b>цифровой збор</b></span></a>
   <nav class="nav" aria-label="Главное меню">
     
     <a class="hide-s" href="portrait.html">Портрет диаспоры</a>
+    <a class="hide-s" href="projects.html">Проекты</a>
     <a class="hide-s" href="index.html#data">Что собираем</a>
     <a class="hide-s" href="index.html#safe">Как защищаем</a>
     <a class="btn small" href="me.html">Мой кабинет</a>
@@ -31,7 +32,7 @@
     
     <input type="hidden" name="first" value="1">
     <fieldset class="q"><legend>Год рождения</legend><p class="why">Только год, без дня и месяца.</p>
-      <input class="in" name="birth_year" value="" inputmode="numeric" maxlength="4" placeholder="ГГГГ" style="max-width:9em">
+      <input class="in" name="birth_year" value="" inputmode="numeric" maxlength="4" placeholder="ГГГГ">
       </fieldset>
     <fieldset class="q"><legend>Пол</legend><div class="opts"><label class="opt"><input type="radio" name="gender" value="Женский"><span>Женский</span></label><label class="opt"><input type="radio" name="gender" value="Мужской"><span>Мужской</span></label><label class="opt"><input type="radio" name="gender" value="Другой вариант"><span>Другой вариант</span></label><label class="opt"><input type="radio" name="gender" value="Предпочитаю не отвечать"><span>Предпочитаю не отвечать</span></label></div></fieldset>
     <fieldset class="q"><legend>Населённый пункт в Сербии</legend><p class="why">Без домашнего адреса.</p>
@@ -41,7 +42,7 @@
       <div class="opts mt"><label class="opt"><input type="radio" name="citizenship_special" value="Без гражданства"><span>Без гражданства</span></label><label class="opt"><input type="radio" name="citizenship_special" value="Предпочитаю не отвечать"><span>Предпочитаю не отвечать</span></label></div>
       <p class="hint">Эти два варианта выбираются отдельно от стран и заменяют их.</p></fieldset>
     <fieldset class="q"><legend>Год переезда в Сербию</legend><p class="why">Год, когда вы начали жить здесь, включая визараны.</p>
-      <input class="in" name="arrived_year" value="" inputmode="numeric" maxlength="4" placeholder="ГГГГ" style="max-width:9em">
+      <input class="in" name="arrived_year" value="" inputmode="numeric" maxlength="4" placeholder="ГГГГ">
       </fieldset>
     <fieldset class="q"><legend>Несовершеннолетние дети живут с вами в Сербии?</legend><div class="opts"><label class="opt"><input type="radio" name="children" value="Да"><span>Да</span></label><label class="opt"><input type="radio" name="children" value="Нет"><span>Нет</span></label><label class="opt"><input type="radio" name="children" value="Предпочитаю не отвечать"><span>Предпочитаю не отвечать</span></label></div></fieldset>
     <fieldset class="q"><legend>Текущая занятость</legend><p class="why">Можно выбрать несколько.</p>
