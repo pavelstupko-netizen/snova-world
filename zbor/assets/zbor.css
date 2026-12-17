@@ -243,3 +243,9 @@ textarea.in{min-height:96px;padding-block:10px;resize:vertical}
 .q input[maxlength="4"]{max-width:9em}
 .card>.bt{margin-top:12px}
 .phome{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.phome .cta{margin-top:0}
+/* запросы к данным, 17.12 */
+.wmark{font-size:13px;font-weight:700;color:var(--dawn-ink);font-variant-numeric:tabular-nums}
+.scrollx{overflow-x:auto}.sub+.wmark{margin-top:12px}.wmark+.card{margin-top:12px}
+summary .pill{margin-left:8px;font-family:var(--sans)}
+.tbl .yes{color:var(--sprout);font-weight:600}.tbl .no{color:var(--ink2)}
+.nw{white-space:nowrap}

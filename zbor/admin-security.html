@@ -21,10 +21,13 @@
   <nav class="side" aria-label="Разделы кабинета">
     
     <a href="admin.html" class="">Сводка</a>
+    <a href="admin-requests.html" class="">Запросы</a>
     
     <a href="admin-people.html" class="">Участники</a>
     <a href="admin-topics.html" class="">Темы</a>
     <a href="admin-projects.html" class="">Проекты</a>
+    
+    
     <a href="admin-journal.html" class="">Журнал</a>
     <a href="admin-security.html" class="on">Защита</a>
     
@@ -46,18 +49,33 @@
   
   <li><span class="pill ok">да</span><b>Журнал не правили задним числом</b><span>Цепочка подписей сходится.</span></li>
   
-  <li><span class="pill ok">да</span><b>У всех админов настроен второй шаг</b><span>Вход — Telegram и код из приложения.</span></li>
+  <li><span class="pill warn">нет</span><b>У всех админов настроен второй шаг</b><span>Без второго шага: 1.</span></li>
   
   <li><span class="pill ok">да</span><b>Сторонних скриптов и счётчиков нет</b><span>Шрифты лежат у нас. Скрипт Telegram — только на странице входа.</span></li>
   
-  <li><span class="pill ok">да</span><b>Подписка выключена</b><span>Подписка заложена в базе, но не работает. Включается флагом ZBOR_SUBSCRIPTION=1.</span></li>
+  <li><span class="pill ok">да</span><b>Подписка выключена</b><span>Подписка заложена в базе, но не работает.</span></li>
+  
+  <li><span class="pill ok">да</span><b>У анонимного мира свой ключ</b><span>Счётчики опроса и данные людей зашифрованы разными ключами.</span></li>
+  
+  <li><span class="pill warn">нет</span><b>Цепочка согласования собрана</b><span>Не назначены: Безопасность.</span></li>
   
   <li><span class="pill warn">нет</span><b>Номера подтверждаются</b><span>Пока нет: способ проверки +381 ещё выбираем. Гипотеза — человек сам шлёт SMS с кодом.</span></li>
   
 </ul>
+<h2 class="sec-s">Кто что видит</h2>
+<div class="card mt scrollx"><table class="tbl">
+  <thead><tr><th>Данные</th><th>Без аккаунта</th><th>Подтверждённый +381</th><th>+381 и боравак</th><th>Команда</th></tr></thead>
+  <tbody><tr><td><b>S0</b> публичное</td><td class="yes">видит</td><td class="yes">видит</td><td class="yes">видит</td><td class="yes">видит</td></tr><tr><td><b>S1</b> сводки</td><td class="no">нет</td><td class="yes">видит</td><td class="yes">видит</td><td class="yes">видит</td></tr><tr><td><b>S2</b> персональное</td><td class="no">нет</td><td class="yes">только своё</td><td class="yes">только своё</td><td class="yes">по роли, с причиной</td></tr><tr><td><b>S3</b> критичное</td><td class="no">нет</td><td class="no">нет</td><td class="yes">только своё</td><td class="yes">только по согласованию</td></tr></tbody>
+</table></div>
+<h2 class="sec-s">Модули</h2>
+<p class="sub">Отключённый модуль не работает совсем. На сервере модуль включается только после проверки безопасности.</p>
+<div class="card"><table class="tbl">
+  <thead><tr><th>Модуль</th><th>Сейчас</th><th class="hide-s">Проверен</th><th class="hide-s">Что важно</th></tr></thead>
+  <tbody><tr><td>Профиль и важные темы</td><td><span class="pill ok">работает</span></td><td class="hide-s">нет</td><td class="hide-s">Соцдем и темы участника, S2.</td></tr><tr><td>Портрет диаспоры</td><td><span class="pill ok">работает</span></td><td class="hide-s">нет</td><td class="hide-s">Открыт снимок, который команда согласовала и опубликовала, S0.</td></tr><tr><td>Библиотека проектов</td><td><span class="pill ok">работает</span></td><td class="hide-s">нет</td><td class="hide-s">Публичные сведения, S0. В архитектуре v5 — позже; включили по решению Кати от 15.12.</td></tr><tr><td>Анонимный опрос</td><td><span class="pill ok">работает</span></td><td class="hide-s">нет</td><td class="hide-s">Без аккаунта. Храним только счётчики. Пока включён только в демо.</td></tr><tr><td>Подтверждение номера</td><td><span class="pill ">выключен</span></td><td class="hide-s">нет</td><td class="hide-s">Способ проверки +381 не выбран. До выбора участник работает без подтверждения.</td></tr><tr><td>Сборы</td><td><span class="pill ">выключен</span></td><td class="hide-s">нет</td><td class="hide-s">Объявляет НКО. Нужны юрлицо и провайдер платежей.</td></tr><tr><td>Голосование</td><td><span class="pill ">выключен</span></td><td class="hide-s">нет</td><td class="hide-s">Только L2: номер и боравак.</td></tr><tr><td>Подписка</td><td><span class="pill ">выключен</span></td><td class="hide-s">нет</td><td class="hide-s">Решение Кати от 14.12: заложена, выключена.</td></tr></tbody>
+</table></div>
 <section class="card mt">
   <h3>Открытые сессии</h3>
-  <p>админов: <b class="tnum">3</b> · участников: <b class="tnum">13</b></p>
+  <p>админов: <b class="tnum">3</b> · участников: <b class="tnum">1</b></p>
 </section>
 </div>
 </div>

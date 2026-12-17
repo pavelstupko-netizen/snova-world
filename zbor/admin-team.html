@@ -21,10 +21,13 @@
   <nav class="side" aria-label="Разделы кабинета">
     
     <a href="admin.html" class="">Сводка</a>
+    <a href="admin-requests.html" class="">Запросы</a>
     
     <a href="admin-people.html" class="">Участники</a>
     <a href="admin-topics.html" class="">Темы</a>
     <a href="admin-projects.html" class="">Проекты</a>
+    
+    
     <a href="admin-journal.html" class="">Журнал</a>
     <a href="admin-security.html" class="">Защита</a>
     
@@ -33,18 +36,47 @@
   </nav>
   <div>
 <h1>Команда кабинета</h1>
-<p class="sub">Три роли. Владелец управляет командой. Админ видит участников и журнал. Аналитик видит только сводку.</p>
+<p class="sub">Три роли. Владелец управляет командой. Админ видит участников и журнал. Аналитик видит только сводку. Отдельно назначьте, кто согласует запросы к данным: это три разных человека.</p>
 
-<div class="card mt">
+<div class="card mt scrollx">
 <table class="tbl">
-  <thead><tr><th>Кто</th><th>Роль</th><th class="hide-s">Второй шаг</th><th class="hide-s">С</th><th></th></tr></thead>
+  <thead><tr><th>Кто</th><th>Роль</th><th class="hide-s">Согласует как</th><th class="hide-s">Группа</th><th class="hide-s">Второй шаг</th><th></th></tr></thead>
   <tbody>
   
   <tr>
-    <td>Демо-владелец <span class="pill">вы</span></td>
-    <td>Владелец</td>
+    <td>Демо-безопасность</td>
+    <td>Аналитик</td><td class="hide-s">Безопасность</td><td class="hide-s">Безопасность</td>
+    <td class="hide-s"><span class="pill warn">ещё нет</span></td>
+    <td><div class="row-actions">
+      <form method="get" action="admin-team.html"><input type="hidden" name="act" value="reset2fa"><input type="hidden" name="h" value="69e7ce0fb028b61b641456e4be0ed160111e5fad5522d9c433f568aa94b42d00"><button class="btn small ghost nw">Сбросить код</button></form>
+      <form method="get" action="admin-team.html"><input type="hidden" name="act" value="remove"><input type="hidden" name="h" value="69e7ce0fb028b61b641456e4be0ed160111e5fad5522d9c433f568aa94b42d00"><button class="btn small danger">Убрать</button></form>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Демо-владелец данных</td>
+    <td>Аналитик</td><td class="hide-s">Владелец данных</td><td class="hide-s">Платформа</td>
     <td class="hide-s"><span class="pill ok">настроен</span></td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td><div class="row-actions">
+      <form method="get" action="admin-team.html"><input type="hidden" name="act" value="reset2fa"><input type="hidden" name="h" value="5e374c9818def4030ff5b259ae9bbd388361771ab1928e8a81ca8fc5c2566f68"><button class="btn small ghost nw">Сбросить код</button></form>
+      <form method="get" action="admin-team.html"><input type="hidden" name="act" value="remove"><input type="hidden" name="h" value="5e374c9818def4030ff5b259ae9bbd388361771ab1928e8a81ca8fc5c2566f68"><button class="btn small danger">Убрать</button></form>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Демо-руководитель</td>
+    <td>Аналитик</td><td class="hide-s">Руководитель группы</td><td class="hide-s">Исследования</td>
+    <td class="hide-s"><span class="pill ok">настроен</span></td>
+    <td><div class="row-actions">
+      <form method="get" action="admin-team.html"><input type="hidden" name="act" value="reset2fa"><input type="hidden" name="h" value="fcce3565a4a2c3b64eeea3cc2bbe162f68442fc95c2cf8c67fb129bffca4e1fe"><button class="btn small ghost nw">Сбросить код</button></form>
+      <form method="get" action="admin-team.html"><input type="hidden" name="act" value="remove"><input type="hidden" name="h" value="fcce3565a4a2c3b64eeea3cc2bbe162f68442fc95c2cf8c67fb129bffca4e1fe"><button class="btn small danger">Убрать</button></form>
+    </div></td>
+  </tr>
+  
+  <tr>
+    <td>Демо-владелец <span class="pill">вы</span></td>
+    <td>Владелец</td><td class="hide-s">—</td><td class="hide-s">Исследования</td>
+    <td class="hide-s"><span class="pill ok">настроен</span></td>
     <td></td>
   </tr>
   
@@ -52,14 +84,16 @@
 </table>
 </div>
 <section class="card mt">
-  <h3>Добавить в команду</h3>
+  <h3>Добавить в команду или изменить роль</h3>
   <p>Нужен номер аккаунта Telegram цифрами. Его покажет бот @userinfobot. Сам человек при первом входе настроит код на телефоне.</p>
   <form method="get" class="inline mt" action="admin-team.html">
     <input type="hidden" name="act" value="add">
     <div class="field"><label for="label">Имя</label><input class="in" id="label" name="label" maxlength="40" required=""></div>
     <div class="field"><label for="tgid">Telegram id</label><input class="in" id="tgid" name="tg" inputmode="numeric" required=""></div>
     <div class="field"><label for="role">Роль</label><select class="in" id="role" name="role"><option value="analyst">Аналитик</option><option value="admin">Админ</option><option value="owner">Владелец</option></select></div>
-    <button class="btn">Добавить</button>
+    <div class="field"><label for="duty">Согласует как</label><select class="in" id="duty" name="duty"><option value="">Не согласует</option><option value="lead">Руководитель группы</option><option value="data">Владелец данных</option><option value="security">Безопасность</option></select></div>
+    <div class="field"><label for="grp">Рабочая группа</label><input class="in" id="grp" name="grp" maxlength="40" placeholder="Исследования"></div>
+    <button class="btn">Сохранить</button>
   </form>
 </section>
 </div>

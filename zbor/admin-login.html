@@ -35,10 +35,13 @@
   <div class="card mt tl">
     <h3>Демо: вход без Telegram</h3>
     
-    <p>На сервере здесь будет только кнопка Telegram. Для показа — вход под демо-владельцем.</p>
+    <p>На сервере здесь будет только кнопка Telegram. Для показа выберите, кем войти. Четыре человека нужны, чтобы пройти согласование запроса.</p>
     <form method="get" action="admin-2fa.html" class="form mt">
       <input type="hidden" name="as" value="admin">
-      <button class="btn">Войти как демо-владелец</button>
+      <button class="btn" name="who" value="0">Войти как демо-владелец</button>
+      <button class="btn ghost" name="who" value="1">Руководитель группы</button>
+      <button class="btn ghost" name="who" value="2">Владелец данных</button>
+      <button class="btn ghost" name="who" value="3">Безопасность</button>
     </form>
     
   </div>

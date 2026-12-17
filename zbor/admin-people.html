@@ -21,10 +21,13 @@
   <nav class="side" aria-label="Разделы кабинета">
     
     <a href="admin.html" class="">Сводка</a>
+    <a href="admin-requests.html" class="">Запросы</a>
     
     <a href="admin-people.html" class="on">Участники</a>
     <a href="admin-topics.html" class="">Темы</a>
     <a href="admin-projects.html" class="">Проекты</a>
+    
+    
     <a href="admin-journal.html" class="">Журнал</a>
     <a href="admin-security.html" class="">Защита</a>
     
@@ -39,16 +42,7 @@
   <button class="btn">Найти</button>
 </form>
 <p class="hint">По имени искать нельзя: имена зашифрованы. Это нарочно. Поиск по номеру записывается в журнал.</p>
-
-<details class="more mt"><summary>Открыть весь список с именами</summary><div>
-  <form method="get" action="admin-people.html" class="inline">
-    
-    <div class="field"><label for="ra">Зачем открываете?</label><input class="in" id="ra" name="reason" minlength="5" maxlength="200" required="" placeholder="Например: сверка перед встречей"></div>
-    <button class="btn">Открыть список</button>
-  </form>
-  <p class="hint">Только для владельца. Причину и число открытых имён увидят все админы в журнале.</p>
-</div></details>
-
+<p class="hint">Нужен список людей целиком или одна группа? <a href="admin-requests.html">Подайте запрос</a>: его согласуют трое.</p>
 <div class="card mt">
 
 <table class="tbl">
@@ -56,9 +50,9 @@
   <tbody>
   
   <tr>
-    <td>П••••а</td>
-    <td class="hide-s tnum">+3816••••••16</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>М•••я</td>
+    <td class="hide-s tnum">+3816••••••88</td>
+    <td class="hide-s tnum">2026-12-17</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -83,8 +77,8 @@
   </tr>
   
   <tr>
-    <td>М••а</td>
-    <td class="hide-s tnum">+3816••••••47</td>
+    <td>Т•••р</td>
+    <td class="hide-s tnum">+3816••••••46</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -110,8 +104,8 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••06</td>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••53</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -137,10 +131,10 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••94</td>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••48</td>
     <td class="hide-s tnum">2026-12-15</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -164,8 +158,8 @@
   </tr>
   
   <tr>
-    <td>Т••••к</td>
-    <td class="hide-s tnum">+3816••••••58</td>
+    <td>П••а</td>
+    <td class="hide-s tnum">+3816••••••86</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -191,8 +185,8 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••05</td>
+    <td>Т•••р</td>
+    <td class="hide-s tnum">+3816••••••14</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -218,8 +212,8 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••88</td>
+    <td>Н••••а</td>
+    <td class="hide-s tnum">+3816••••••90</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -245,8 +239,8 @@
   </tr>
   
   <tr>
-    <td>О•я</td>
-    <td class="hide-s tnum">+3816••••••53</td>
+    <td>К••я</td>
+    <td class="hide-s tnum">+3816••••••71</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -272,10 +266,10 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••29</td>
+    <td>А••а</td>
+    <td class="hide-s tnum">+3816••••••33</td>
     <td class="hide-s tnum">2026-12-15</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -299,8 +293,8 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••59</td>
+    <td>М••а</td>
+    <td class="hide-s tnum">+3816••••••47</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -326,8 +320,8 @@
   </tr>
   
   <tr>
-    <td>Т•••р</td>
-    <td class="hide-s tnum">+3816••••••46</td>
+    <td>С••ж</td>
+    <td class="hide-s tnum">+3816••••••29</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -353,8 +347,8 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••17</td>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••19</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -380,8 +374,8 @@
   </tr>
   
   <tr>
-    <td>А•••а</td>
-    <td class="hide-s tnum">+3816••••••19</td>
+    <td>П••••а</td>
+    <td class="hide-s tnum">+3816••••••16</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -407,8 +401,8 @@
   </tr>
   
   <tr>
-    <td>К••я</td>
-    <td class="hide-s tnum">+3816••••••71</td>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••62</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -434,8 +428,8 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••59</td>
+    <td>Н••••а</td>
+    <td class="hide-s tnum">+3816••••••89</td>
     <td class="hide-s tnum">2026-12-15</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -461,9 +455,9 @@
   </tr>
   
   <tr>
-    <td>П••а</td>
-    <td class="hide-s tnum">+3816••••••86</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••76</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -488,9 +482,9 @@
   </tr>
   
   <tr>
-    <td>А•••а</td>
-    <td class="hide-s tnum">+3816••••••48</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>А••а</td>
+    <td class="hide-s tnum">+3816••••••26</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -515,9 +509,9 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••67</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>Ю•я</td>
+    <td class="hide-s tnum">+3816••••••91</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -542,10 +536,10 @@
   </tr>
   
   <tr>
-    <td>В••а</td>
-    <td class="hide-s tnum">+3816••••••62</td>
-    <td class="hide-s tnum">2026-12-15</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••30</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -569,9 +563,9 @@
   </tr>
   
   <tr>
-    <td>А••а</td>
-    <td class="hide-s tnum">+3816••••••33</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>Д••а</td>
+    <td class="hide-s tnum">+3816••••••26</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -596,10 +590,10 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••50</td>
-    <td class="hide-s tnum">2026-12-15</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••85</td>
+    <td class="hide-s tnum">2026-12-14</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -623,9 +617,9 @@
   </tr>
   
   <tr>
-    <td>Т•••р</td>
-    <td class="hide-s tnum">+3816••••••14</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>Д••а</td>
+    <td class="hide-s tnum">+3816••••••52</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -650,9 +644,9 @@
   </tr>
   
   <tr>
-    <td>Н••••а</td>
-    <td class="hide-s tnum">+3816••••••90</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••23</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -677,9 +671,9 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••95</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>К••••л</td>
+    <td class="hide-s tnum">+3816••••••28</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -704,9 +698,9 @@
   </tr>
   
   <tr>
-    <td>С••ж</td>
-    <td class="hide-s tnum">+3816••••••29</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••41</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -731,9 +725,9 @@
   </tr>
   
   <tr>
-    <td>М•••я</td>
-    <td class="hide-s tnum">+3816••••••93</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••37</td>
+    <td class="hide-s tnum">2026-12-14</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -758,9 +752,9 @@
   </tr>
   
   <tr>
-    <td>Н••••а</td>
-    <td class="hide-s tnum">+3816••••••89</td>
-    <td class="hide-s tnum">2026-12-15</td>
+    <td>К•••а</td>
+    <td class="hide-s tnum">+3816••••••58</td>
+    <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -785,10 +779,10 @@
   </tr>
   
   <tr>
-    <td>Д••а</td>
-    <td class="hide-s tnum">+3816••••••26</td>
-    <td class="hide-s tnum">2026-12-14</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td>К•••а</td>
+    <td class="hide-s tnum">+3816••••••16</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -812,10 +806,10 @@
   </tr>
   
   <tr>
-    <td>О•я</td>
-    <td class="hide-s tnum">+3816••••••30</td>
-    <td class="hide-s tnum">2026-12-14</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td>Т•••р</td>
+    <td class="hide-s tnum">+3816••••••67</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -839,9 +833,9 @@
   </tr>
   
   <tr>
-    <td>без имени</td>
-    <td class="hide-s tnum">+3816••••••85</td>
-    <td class="hide-s tnum">2026-12-14</td>
+    <td>К••я</td>
+    <td class="hide-s tnum">+3816••••••63</td>
+    <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -866,10 +860,10 @@
   </tr>
   
   <tr>
-    <td>В••а</td>
-    <td class="hide-s tnum">+3816••••••76</td>
-    <td class="hide-s tnum">2026-12-14</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>Ю•я</td>
+    <td class="hide-s tnum">+3816••••••01</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -893,10 +887,10 @@
   </tr>
   
   <tr>
-    <td>К••••л</td>
-    <td class="hide-s tnum">+3816••••••28</td>
-    <td class="hide-s tnum">2026-12-14</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>И•а</td>
+    <td class="hide-s tnum">+3816••••••00</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -920,9 +914,9 @@
   </tr>
   
   <tr>
-    <td>О•я</td>
-    <td class="hide-s tnum">+3816••••••37</td>
-    <td class="hide-s tnum">2026-12-14</td>
+    <td>Е••р</td>
+    <td class="hide-s tnum">+3816••••••15</td>
+    <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -947,9 +941,9 @@
   </tr>
   
   <tr>
-    <td>без имени</td>
-    <td class="hide-s tnum">+3816••••••41</td>
-    <td class="hide-s tnum">2026-12-14</td>
+    <td>М••а</td>
+    <td class="hide-s tnum">+3816••••••65</td>
+    <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -974,9 +968,9 @@
   </tr>
   
   <tr>
-    <td>Д••а</td>
-    <td class="hide-s tnum">+3816••••••52</td>
-    <td class="hide-s tnum">2026-12-14</td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••12</td>
+    <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -1001,9 +995,9 @@
   </tr>
   
   <tr>
-    <td>А•••а</td>
-    <td class="hide-s tnum">+3816••••••23</td>
-    <td class="hide-s tnum">2026-12-14</td>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••74</td>
+    <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -1028,10 +1022,10 @@
   </tr>
   
   <tr>
-    <td>А••а</td>
-    <td class="hide-s tnum">+3816••••••26</td>
-    <td class="hide-s tnum">2026-12-14</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td>О•я</td>
+    <td class="hide-s tnum">+3816••••••57</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1055,10 +1049,10 @@
   </tr>
   
   <tr>
-    <td>Ю•я</td>
-    <td class="hide-s tnum">+3816••••••91</td>
-    <td class="hide-s tnum">2026-12-14</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••42</td>
+    <td class="hide-s tnum">2026-12-13</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1082,8 +1076,8 @@
   </tr>
   
   <tr>
-    <td>К•••а</td>
-    <td class="hide-s tnum">+3816••••••16</td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••40</td>
     <td class="hide-s tnum">2026-12-13</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
@@ -1109,10 +1103,10 @@
   </tr>
   
   <tr>
-    <td>И•а</td>
-    <td class="hide-s tnum">+3816••••••00</td>
+    <td>А•••а</td>
+    <td class="hide-s tnum">+3816••••••36</td>
     <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1136,10 +1130,10 @@
   </tr>
   
   <tr>
-    <td>К•••а</td>
-    <td class="hide-s tnum">+3816••••••58</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••20</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1163,9 +1157,9 @@
   </tr>
   
   <tr>
-    <td>Т•••р</td>
-    <td class="hide-s tnum">+3816••••••67</td>
-    <td class="hide-s tnum">2026-12-13</td>
+    <td>В••а</td>
+    <td class="hide-s tnum">+3816••••••45</td>
+    <td class="hide-s tnum">2026-12-12</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -1190,10 +1184,10 @@
   </tr>
   
   <tr>
-    <td>без имени</td>
-    <td class="hide-s tnum">+3816••••••42</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td>Л••а</td>
+    <td class="hide-s tnum">+3816••••••69</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1217,10 +1211,10 @@
   </tr>
   
   <tr>
-    <td>А•••а</td>
-    <td class="hide-s tnum">+3816••••••36</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••13</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1244,9 +1238,9 @@
   </tr>
   
   <tr>
-    <td>О•я</td>
-    <td class="hide-s tnum">+3816••••••57</td>
-    <td class="hide-s tnum">2026-12-13</td>
+    <td>без имени</td>
+    <td class="hide-s tnum">+3816••••••07</td>
+    <td class="hide-s tnum">2026-12-12</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -1271,10 +1265,10 @@
   </tr>
   
   <tr>
-    <td>Е••р</td>
-    <td class="hide-s tnum">+3816••••••15</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>Н••••а</td>
+    <td class="hide-s tnum">+3816••••••27</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1298,10 +1292,10 @@
   </tr>
   
   <tr>
-    <td>К••я</td>
-    <td class="hide-s tnum">+3816••••••63</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td>С••ж</td>
+    <td class="hide-s tnum">+3816••••••56</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1325,9 +1319,9 @@
   </tr>
   
   <tr>
-    <td>без имени</td>
-    <td class="hide-s tnum">+3816••••••12</td>
-    <td class="hide-s tnum">2026-12-13</td>
+    <td>М••а</td>
+    <td class="hide-s tnum">+3816••••••52</td>
+    <td class="hide-s tnum">2026-12-12</td>
     <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
@@ -1352,10 +1346,10 @@
   </tr>
   
   <tr>
-    <td>М••а</td>
-    <td class="hide-s tnum">+3816••••••65</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill ok">да</span></td>
+    <td>В••я</td>
+    <td class="hide-s tnum">+3816••••••00</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill">нет</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1379,10 +1373,10 @@
   </tr>
   
   <tr>
-    <td>Ю•я</td>
-    <td class="hide-s tnum">+3816••••••01</td>
-    <td class="hide-s tnum">2026-12-13</td>
-    <td class="hide-s"><span class="pill">нет</span></td>
+    <td>К••я</td>
+    <td class="hide-s tnum">+3816••••••75</td>
+    <td class="hide-s tnum">2026-12-12</td>
+    <td class="hide-s"><span class="pill ok">да</span></td>
     <td><div class="row-actions">
       <details><summary class="btn small ghost">Открыть</summary>
         <form class="pop" method="get" action="admin-people.html">
@@ -1412,7 +1406,7 @@
 
 <div class="pager">
   
-  <span class="tnum">Страница 1 из 4 · всего 173</span>
+  <span class="tnum">Страница 1 из 4 · всего 161</span>
   <a class="btn small ghost" href="index.html">Дальше</a>
 </div>
 
