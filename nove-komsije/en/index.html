@@ -42,13 +42,9 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}
 .hero h1{font-size:clamp(52px,6.6vw,96px);line-height:.95;letter-spacing:-.035em;font-weight:900}
 .hero p{font-size:clamp(20px,1.8vw,25px);max-width:36ch;margin-top:20px;line-height:1.45}
 .hero .btn{margin-top:30px}
-.giant{width:100%;max-width:500px;height:auto;justify-self:end}
-.giant path{transform-box:fill-box;transform-origin:center}
-.giant .r-navy{animation:inL 1.4s cubic-bezier(.2,.7,.2,1) both, drift 11s ease-in-out 1.4s infinite alternate}
-.giant .r-teal{animation:inB 1.4s cubic-bezier(.2,.7,.2,1) .15s both, drift 13s ease-in-out 1.6s infinite alternate-reverse}
-.giant .r-apr{animation:inT 1.4s cubic-bezier(.2,.7,.2,1) .3s both, sun 9s ease-in-out 1.8s infinite alternate}
-@keyframes inL{from{transform:translateX(-30%);opacity:0}}@keyframes inB{from{transform:translateY(30%);opacity:0}}@keyframes inT{from{transform:translate(20%,-30%) scale(.7);opacity:0}}
-@keyframes drift{to{transform:translateX(-1.6%)}}@keyframes sun{to{transform:translate(1.5%,-2%) scale(1.03)}}
+.giant{width:100%;max-width:500px;height:auto;justify-self:end;overflow:visible;animation:mkIn 1.2s cubic-bezier(.2,.7,.2,1) both}
+.giant .r-apr{transform-box:fill-box;transform-origin:center;animation:sunIn 1.3s cubic-bezier(.2,.7,.2,1) .35s both, sun 9s ease-in-out 1.7s infinite alternate}
+@keyframes mkIn{from{opacity:0;transform:translateY(28px) scale(.96)}}@keyframes sunIn{from{opacity:0;transform:translate(14%,-14%) scale(.8)}}@keyframes sun{to{transform:translate(1.2%,-1.6%)}}
 .sec{padding-block:clamp(72px,8vw,128px)}
 /* intro statement */
 .stmt{font-size:clamp(24px,2.6vw,36px);font-weight:800;line-height:1.32;max-width:30em;letter-spacing:-.01em}
